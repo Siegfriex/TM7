@@ -6,9 +6,6 @@
     <img src="https://img.shields.io/badge/Python-3.12.3-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Tested Python 3.12.3">
     <img src="https://img.shields.io/badge/pandas-3.0.3-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Tested pandas 3.0.3">
     <img src="https://img.shields.io/badge/NumPy-2.4.6-4DABCF?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="Tested NumPy 2.4.6">
-    <img src="https://img.shields.io/badge/PyArrow-24.0.0-536A87?style=flat-square" alt="Tested PyArrow 24.0.0">
-    <img src="https://img.shields.io/badge/Matplotlib-3.11.0-375C79?style=flat-square" alt="Tested Matplotlib 3.11.0">
-    <img src="https://img.shields.io/badge/JupyterLab-4.6.0-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Tested JupyterLab 4.6.0">
   </p>
   <p>
     <img src="https://img.shields.io/badge/Period-2020.01%E2%80%932026.07-526D82?style=flat-square" alt="Observation period 2020.01–2026.07">
@@ -16,11 +13,9 @@
     <img src="https://img.shields.io/badge/Period_B-2024%E2%80%932026.07-185F7A?style=flat-square" alt="Period B 2024–2026.07">
     <img src="https://img.shields.io/badge/Data-69%2C354_postings-387B82?style=flat-square" alt="69,354 postings in the internal dataset">
     <img src="https://img.shields.io/badge/Primary-44%2C419_postings-387B82?style=flat-square" alt="44,419 primary analysis postings">
-    <img src="https://img.shields.io/badge/Notebook-Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter Notebook">
   </p>
   <p>
     <img src="https://img.shields.io/badge/Status-Research_in_progress-64748B?style=flat-square" alt="Research in progress">
-    <img src="https://img.shields.io/badge/Corpus-Restricted_access-9A6338?style=flat-square" alt="Corpus restricted access">
     <a href="LICENSE"><img src="https://img.shields.io/badge/Code_license-MIT-64748B?style=flat-square" alt="Code license MIT"></a>
   </p>
 </div>
